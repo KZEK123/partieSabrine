@@ -1,0 +1,46 @@
+
+body, .login-pf body {
+    background: #eff6ff !important;
+    background-color: #eff6ff !important;
+    background-image: none !important;
+
+    font-family: 'Inter', sans-serif !important;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Force la carte blanche */
+.login-pf-page .card-pf {
+    background: #ffffff !important;
+    border-radius: 20px !important;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05) !important;
+    max-width: 450px !important;
+    width: 100% !important;
+    margin: auto !important;
+    border: 1px solid #f1f5f9 !important;
+}
+
+/* Cache le header inutile */
+#kc-header, .login-pf-header { display: none !important; }
+
+/* Style des inputs */
+input.form-control {
+    background-color: #f8fafc !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 8px !important;
+    height: 45px !important;
+    width: 100% !important;
+}
+
+/* Style du bouton */
+input[type="submit"] {
+    background-color: #1e3a8a !important;
+    color: white !important;
+    height: 48px !important;
+    border-radius: 8px !important;
+    width: 100% !important;
+    margin-top: 20px !important;
+}
